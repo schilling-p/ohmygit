@@ -1,0 +1,11 @@
+# pack-refs with: peeled fully-peeled sorted 
+efa846ec3211c76ebf65fb417448f00cef9cbf2e refs/heads/authorization
+597acab63dad5cb54261c43baa6f37c0e2b4e333 refs/heads/backend_refactor
+078f88d3db551fbff28071827c459e5681648d3f refs/heads/branching
+4f8526cfa8aa9454925de0c6316f2b815a928cf1 refs/heads/create_repo
+1f060815e23ec94205e93c9741367e054d01bd0f refs/heads/dashboard
+da58d8642eafec2ec66b4291c627647fef836651 refs/heads/duplicates
+41cc01546321c53b9f69ce141459336605f5452a refs/heads/frontend_development
+e5d0897251dcbc77933ab12cc2170c733bfc6dbd refs/heads/master
+c15673c497c4ac4ffe1297da92c6fd472a252c09 refs/heads/smartHttp
+ccfb7bceb643c847a9690a3c39d89e2ec3ea7155 refs/heads/templating
